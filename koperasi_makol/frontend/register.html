@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Akun Baru - Koperasi</title>
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="auth-page">
+
+  <a href="index.html" class="auth-back-link">
+    <span aria-hidden="true">&larr;</span>
+    <span>Kembali ke Beranda</span>
+  </a>
+
+  <main class="auth-wrapper">
+    <section class="auth-card" aria-labelledby="authHeading">
+
+      <!-- Logo Brand Koperasi (Gambar 1) -->
+      <a href="index.html" class="auth-brand-logo" title="Kembali ke Beranda">
+        <div class="logo-icon-grid" aria-hidden="true">
+          <div class="logo-dot"></div>
+          <div class="logo-dot"></div>
+          <div class="logo-dot"></div>
+          <div class="logo-dot"></div>
+        </div>
+        <span>Koperasi Makol Maju Bersama</span>
+      </a>
+
+      <!-- Judul & Subjudul -->
+      <header class="auth-header">
+        <h1 id="authHeading">Buat akun Koperasi</h1>
+        <p id="authSubtitle">
+          Sudah punya akun?
+          <a href="login.html" class="auth-inline-link">Masuk di sini</a>
+        </p>
+      </header>
+
+      <!-- Form Sign Up: Nama Lengkap, Email, dan No. Telepon -->
+      <form class="auth-form" id="registerForm">
+        <p id="authError" class="auth-status-banner" role="alert" hidden style="background:#FEF2F2;border-color:#FECACA;color:#991B1B;"></p>
+
+        <!-- Field 1: Nama Lengkap -->
+        <div class="auth-field">
+          <label for="nameRegisterInput" class="visually-hidden">Nama Lengkap</label>
+          <input
+            type="text"
+            id="nameRegisterInput"
+            name="name"
+            class="auth-input"
+            placeholder="Nama Lengkap Anda"
+            autocomplete="name"
+          >
+        </div>
+
+        <!-- Field 2: Email -->
+        <div class="auth-field">
+          <label for="emailRegisterInput" class="visually-hidden">Alamat Email</label>
+          <input
+            type="email"
+            id="emailRegisterInput"
+            name="email"
+            class="auth-input"
+            placeholder="Email Anda"
+            autocomplete="email"
+            spellcheck="false"
+          >
+        </div>
+
+        <!-- Field 3: Nomor Telepon -->
+        <div class="auth-field">
+          <label for="phoneRegisterInput" class="visually-hidden">Nomor Telepon</label>
+          <input
+            type="tel"
+            id="phoneRegisterInput"
+            name="phone"
+            class="auth-input"
+            placeholder="Nomor Telepon (WhatsApp)"
+            autocomplete="tel"
+          >
+        </div>
+
+        <!-- Field 4: Kata Sandi -->
+        <div class="auth-field">
+          <label for="passwordRegisterInput" class="visually-hidden">Kata Sandi</label>
+          <input
+            type="password"
+            id="passwordRegisterInput"
+            name="password"
+            class="auth-input"
+            placeholder="Kata Sandi (minimal 8 karakter)"
+            autocomplete="new-password"
+            minlength="8"
+            required
+          >
+        </div>
+        <button type="submit" id="submitBtn" class="auth-btn-primary" style="border:0;cursor:pointer;">Daftar Sekarang &rarr;</button>
+
+      </form>
+
+      
+
+      <!-- Catatan Syarat & Kebijakan -->
+      <p class="auth-legal">
+        Dengan mendaftar, Anda membaca dan menyetujui
+        <a href="index.html">Syarat Layanan</a> dan
+        <a href="index.html">Kebijakan Privasi</a> kami.
+      </p>
+
+    </section>
+  </main>
+  <script src="js/auth-pages.js"></script>
+
+</body>
+</html>

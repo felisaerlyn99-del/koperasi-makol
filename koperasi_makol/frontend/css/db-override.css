@@ -1,0 +1,4 @@
+/* Elemen template yang belum punya data di database (harga coret & rating) */
+.price-original,
+.product-rating-box,
+#productOrigPriceDisplay { display: none !important; }

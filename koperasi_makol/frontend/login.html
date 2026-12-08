@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk Akun - Koperasi Makol</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <!-- Tema Modern Earth: harus paling akhir -->
+  <link rel="stylesheet" href="css/auth-makol.css">
+</head>
+<body class="auth-page">
+
+  <a href="index.html" class="auth-back-link">
+    <span aria-hidden="true">&larr;</span>
+    <span>Kembali ke Beranda</span>
+  </a>
+
+  <main class="auth-wrapper">
+    <section class="auth-card" aria-labelledby="authHeading">
+
+      <!-- Logo Brand Koperasi -->
+      <a href="index.html" class="auth-brand-logo" title="Kembali ke Beranda">
+        <div class="logo-icon-grid" aria-hidden="true">
+          <div class="logo-dot"></div>
+          <div class="logo-dot"></div>
+          <div class="logo-dot"></div>
+          <div class="logo-dot"></div>
+        </div>
+        <span>Koperasi Makol</span>
+      </a>
+
+      <!-- Judul & Subjudul -->
+      <header class="auth-header">
+        <h1 id="authHeading">Halo, selamat datang!</h1>
+        <p id="authSubtitle">
+          Baru pertama kali di sini?
+          <a href="register.html" class="auth-inline-link">Daftar gratis</a>
+        </p>
+      </header>
+
+      <!-- Form Sign In: Email & Kata Sandi -->
+      <form class="auth-form" id="loginForm">
+        <p id="authError" class="auth-status-banner auth-status-banner--error" role="alert" hidden></p>
+
+        <div class="auth-field">
+          <label for="emailInput" class="visually-hidden">Alamat Email</label>
+          <input
+            type="email"
+            id="emailInput"
+            name="email"
+            class="auth-input"
+            placeholder="Email Anda"
+            autocomplete="username"
+            spellcheck="false"
+          >
+        </div>
+
+        <div class="auth-field">
+          <label for="passwordInput" class="visually-hidden">Kata Sandi</label>
+          <input
+            type="password"
+            id="passwordInput"
+            name="password"
+            class="auth-input"
+            placeholder="Kata Sandi Anda"
+            autocomplete="current-password"
+          >
+        </div>
+
+        <button type="submit" id="submitBtn" class="auth-btn-primary">Masuk Sekarang &rarr;</button>
+      </form>
+
+      <!-- Catatan Syarat & Kebijakan -->
+      <p class="auth-legal">
+        Dengan melanjutkan, Anda membaca dan menyetujui
+        <a href="index.html">Syarat Layanan</a> dan
+        <a href="index.html">Kebijakan Privasi</a> kami.
+      </p>
+
+    </section>
+  </main>
+
+  <script src="js/auth-pages.js"></script>
+
+</body>
+</html>
